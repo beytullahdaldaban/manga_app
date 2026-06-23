@@ -1,0 +1,20 @@
+name: manga_app
+description: EFC304 Flutter Final Projesi
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  flutter_bloc: ^9.1.1
+  http: ^1.2.1
+  shared_preferences: ^2.5.5
+  go_router: ^17.2.3
+
+flutter:
+  uses-material-design: true
+dev_dependencies:
+  flutter_lints: ^6.0.0
